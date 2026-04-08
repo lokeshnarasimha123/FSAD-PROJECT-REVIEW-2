@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Portal | Announcements</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">LMS Portal</div>
+      <nav class="topnav">
+        <a href="index.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="announcements.html" class="active">Announcements</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h1>Announcements</h1>
+            <p>Publish news, alerts, and updates directly to students and instructors.</p>
+          </div>
+          <button class="button button-primary" onclick="showAnnouncementForm();">New Announcement</button>
+        </div>
+
+        <div id="announcementsFeed" class="announcement-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal();">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>initLMSPage('announcements');</script>
+</body>
+</html>

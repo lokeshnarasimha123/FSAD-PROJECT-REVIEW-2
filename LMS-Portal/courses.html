@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Portal | Courses</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">LMS Portal</div>
+      <nav class="topnav">
+        <a href="index.html">Dashboard</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h1>Course Catalog</h1>
+            <p>Organize your course offerings and update curriculum status instantly.</p>
+          </div>
+          <button class="button button-primary" onclick="showCourseForm();">Add Course</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="table" aria-label="Courses table">
+            <thead>
+              <tr>
+                <th>Course</th>
+                <th>Instructor</th>
+                <th>Status</th>
+                <th>Completion</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="coursesTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Course summary</h2>
+        <div class="grid-panel compact">
+          <article class="status-card small">
+            <span class="status-label">Published</span>
+            <strong id="coursesPublished">0</strong>
+          </article>
+          <article class="status-card small">
+            <span class="status-label">Draft</span>
+            <strong id="coursesDraft">0</strong>
+          </article>
+          <article class="status-card small">
+            <span class="status-label">Archived</span>
+            <strong id="coursesArchived">0</strong>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal();">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>initLMSPage('courses');</script>
+</body>
+</html>

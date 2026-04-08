@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Portal | Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">LMS Portal</div>
+      <nav class="topnav">
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="hero-card">
+        <div>
+          <p class="eyebrow">Advanced Learning Management</p>
+          <h1>Welcome back, Sarah</h1>
+          <p>Track student progress, manage courses, publish announcements, and keep the LMS updated from one responsive portal.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="courses.html">Open Courses</a>
+          <a class="button button-secondary" href="assignments.html">View Assignments</a>
+        </div>
+      </section>
+
+      <section class="grid-panel">
+        <article class="status-card">
+          <span class="status-label">Active Courses</span>
+          <strong id="dashboardCourses">0</strong>
+        </article>
+        <article class="status-card">
+          <span class="status-label">Enrolled Learners</span>
+          <strong id="dashboardStudents">0</strong>
+        </article>
+        <article class="status-card">
+          <span class="status-label">Pending Tasks</span>
+          <strong id="dashboardTasks">0</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Recent announcements</h2>
+            <p>See the latest messages shared with students and instructors.</p>
+          </div>
+          <a class="link-button" href="announcements.html">Manage announcements</a>
+        </div>
+        <div id="dashboardAnnouncements" class="announcement-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Upcoming assignments</h2>
+            <p>Keep tasks on schedule and review pending grading work.</p>
+          </div>
+          <a class="link-button" href="assignments.html">Open assignments</a>
+        </div>
+        <div id="dashboardAssignments" class="task-list"></div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+  <script>initLMSPage('dashboard');</script>
+</body>
+</html>

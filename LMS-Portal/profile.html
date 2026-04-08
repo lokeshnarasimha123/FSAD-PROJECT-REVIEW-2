@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Portal | Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">LMS Portal</div>
+      <nav class="topnav">
+        <a href="index.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="profile.html" class="active">Profile</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h1>User profile</h1>
+            <p>Update your administrator profile and notification preferences.</p>
+          </div>
+        </div>
+
+        <form id="profileForm" class="form-panel" onsubmit="saveProfile(event);">
+          <div class="field-row">
+            <label for="profileName">Name</label>
+            <input id="profileName" type="text" required />
+          </div>
+          <div class="field-row">
+            <label for="profileTitle">Title</label>
+            <input id="profileTitle" type="text" required />
+          </div>
+          <div class="field-row">
+            <label for="profileEmail">Email</label>
+            <input id="profileEmail" type="email" required />
+          </div>
+          <div class="field-row">
+            <label for="profileNotifications">Notifications</label>
+            <select id="profileNotifications">
+              <option>All updates</option>
+              <option>Only announcements</option>
+              <option>Only urgent alerts</option>
+            </select>
+          </div>
+          <button type="submit" class="button button-primary">Save profile</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script>initLMSPage('profile');</script>
+</body>
+</html>
